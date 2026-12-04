@@ -26,9 +26,9 @@ dependencies = [
 ]
 [dependency-groups]
 dev = [
-  "prek==0.5.11",
+  "prek==0.5.12",
   "ruff==0.17.6",
-  "ty==0.0.109",
+  "ty==0.0.115",
 ]
 test = [
   "aiointercept==1.0.0",
