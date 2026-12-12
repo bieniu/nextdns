@@ -12,7 +12,7 @@ on:
 jobs:
   pr_labels:
     permissions:
-      contents: read
+      pull-requests: read
     name: Verify label
     runs-on: ubuntu-latest
     steps:
